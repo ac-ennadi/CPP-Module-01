@@ -1,17 +1,15 @@
-#include "Zombie.hpp"
-#include <iostream>
+# include "Zombie.hpp"
+# include <iostream>
 
-Zombie::Zombie(std::string name)
-{
-    this->name = name;
-}
+Zombie::Zombie(std::string name) {
+    Zombie::name = name;
+};
 
-Zombie::~Zombie()
-{
-    std::cout << " is destroyed\n";
-}
+Zombie::~Zombie() {
+    std::cout << "Zombie " << name << " is destroyed" << std::endl;
+};
 
-void Zombie::announce()
+void Zombie::announce() 
 {
-    std::cout << ": BraiiiiiiinnnzzzZ...\n";
+    std::cout << name << ": BraiiiiiiinnnzzzZ...\n";
 }

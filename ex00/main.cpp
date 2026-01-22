@@ -1,20 +1,12 @@
 #include "Zombie.hpp"
-#include <iostream>
-
-Zombie* newZombie(std::string name);
-void randomChump(std::string name);
 
 int main()
 {
-    // Heap zombie
+    randomChump("StackZombie");
+
     Zombie* heapZombie = newZombie("HeapZombie");
     heapZombie->announce();
-    delete heapZombie; // destructor called here
-
-    std::cout << "-----" << std::endl;
-
-    // Stack zombie
-    randomChump("StackZombie"); // destructor called automatically
+    delete heapZombie;
 
     return 0;
 }
